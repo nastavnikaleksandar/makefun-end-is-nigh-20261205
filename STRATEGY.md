@@ -10,7 +10,7 @@ This line was selected because it hits all five judge priorities in one tight, c
 2. **Genuine surprise** — The punchline lands unexpectedly: readers ITT instantly visualize a planetary-scale password reset, not a tired "the sun explodes" or "climate change" joke.
 3. **Day fits the reason** — The "IT admin retiring" is a natural fit for "nobody knows the password": if the administrator who set up the sun's life-support systems (or the Earth's digital infrastructure) retires, the sun literally can't reboot. The metaphor works on both a literal and satirical level.
 4. **Fresh invention** — While IT-retirement jokes are common, pairing it with the sun's "password" is an unlikely but clear twist that another entry would struggle to parody.
-5. **Brevity** — At 94 visible characters, it leaves room for the judge to register the joke without a long setup.
+5. **Brevity** — At 92 visible characters, it leaves room for the judge to register the joke without a long setup.
 
 ## 10 alternative predictions (for comparison)
 
@@ -29,7 +29,7 @@ This line was selected because it hits all five judge priorities in one tight, c
 
 | Prediction | Date/Reason Fit | Surprise | Originality | Brevity |
 |---|---|---|---|---|
-| **Chosen** | **Perfect: IT admin = password keeper for the "system"** | **High: unexpected solar password reset** | **High: IT + astronomy twist** | **94 chars, tight** |
+| **Chosen** | **Perfect: IT admin = password keeper for the "system"** | **High: unexpected solar password reset** | **High: IT + astronomy twist** | **92 chars, tight** |
 | Y2K reboot | Good | Medium | Low (classic) | 70 chars |
 | Leap Day mistake | Weak (arbitrary) | Low | Low | 62 chars |
 | Caesar's Ides | Moderate | Medium | Medium | 68 chars |
@@ -41,4 +41,4 @@ This line was selected because it hits all five judge priorities in one tight, c
 | Storage quota expires | Moderate | Low | Medium | 74 chars |
 | Moon moving out | Weak | Low | Low | 70 chars |
 
-The chosen prediction dominates because the IT-admin-as-caretaker-of-the-sun metaphor is both surprising and inevitable once stated — it gives the day and reason equal weight, the surprise lands instantly, and the 94-character length is punchy without wasting a single word.
+The chosen prediction dominates because the IT-admin-as-caretaker-of-the-sun metaphor is both surprising and inevitable once stated — it gives the day and reason equal weight, the surprise lands instantly, and the 92-character length is punchy without wasting a single word.
